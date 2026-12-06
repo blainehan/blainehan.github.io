@@ -986,5 +986,9 @@
     "description": "민사·형사·행정 소송 과정에서 재무제표 (Financial Statements)는 및 독립된 회계법인에 의한 회계감사보고서 (Independent Auditors’ Report)가 기업의…",
     "date_iso": "2026-12-04T12:44:14+09:00",
     "date_display": "2026. 12. 04"
+  },
+  "https://blog.naver.com/lumi_translate/224505306614?fromRss=true&trackingCode=rss": {
+    "excluded": true,
+    "category": "번역과 일상"
   }
 }
