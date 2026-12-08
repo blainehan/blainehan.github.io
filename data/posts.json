@@ -990,5 +990,21 @@
   "https://blog.naver.com/lumi_translate/224505306614?fromRss=true&trackingCode=rss": {
     "excluded": true,
     "category": "번역과 일상"
+  },
+  "https://blog.naver.com/lumi_translate/224507517729?fromRss=true&trackingCode=rss": {
+    "slug": "2026-12-bank-statement-224507517729",
+    "title": "[2026.12] 독일 은행거래내역서(Bank Statement) (영문) 번역공증했습니다.",
+    "category": "계약서/관공서제출서류",
+    "description": "해외에서 생활 혹은 근무 중이라 해외 은행거래가 원활한 경우, 국내 은행에서 대출 등을 신청하기 위해서는 해외 은행 거래내역서 ( Bank Statement) 를 번역공증해서 제출해야 합니다. ​…",
+    "date_iso": "2026-12-08T11:20:00+09:00",
+    "date_display": "2026. 12. 08"
+  },
+  "https://blog.naver.com/lumi_translate/224504194811?fromRss=true&trackingCode=rss": {
+    "slug": "2026-12-judgment-224504194811",
+    "title": "[2026.12] 호주 워킹홀리데이 비자 호주 내무부(이민성) 제출용 판결문 (Judgment) 번역 및 번역확인증명서 발급했습니다",
+    "category": "번역행정사(영어)",
+    "description": "한국 재외동포청에서 제공하는 호주 워킹홀리데이 비자의 신청방법을 간략히 요약 하면 다음과 같습니다. ​ 신청 방법 (참고 영상 : https://youtu.be/5HQJnMYdQPs ) 호주…",
+    "date_iso": "2026-12-07T12:20:00+09:00",
+    "date_display": "2026. 12. 07"
   }
 }
