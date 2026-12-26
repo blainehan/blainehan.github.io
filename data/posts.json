@@ -1102,5 +1102,9 @@
     "description": "인도 국적자의 한국 취업비자(E-7 등) 신청 시 범죄경력증명서(Police Clearance Certificate, PCC)는 비자 종류·심사 기관(재외공관 또는 출입국·외국인청)에 따라 제출…",
     "date_iso": "2026-12-24T12:30:00+09:00",
     "date_display": "2026. 12. 24"
+  },
+  "https://blog.naver.com/lumi_translate/224530386355?fromRss=true&trackingCode=rss": {
+    "excluded": true,
+    "category": "번역과 일상"
   }
 }
