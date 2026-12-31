@@ -1122,5 +1122,9 @@
     "description": "영국 영주권 신청 시 체류 기간이 다소 부족하더라도 정당한 이유가 있음을 증명하면 영주권 신청이 받아들여질 가능성이 있습니다. ​ 가령 부모님의 병환을 간호하기 위해 해당기간 귀국할 수밖에…",
     "date_iso": "2026-12-30T08:47:09+09:00",
     "date_display": "2026. 12. 30"
+  },
+  "https://blog.naver.com/lumi_translate/224537679099?fromRss=true&trackingCode=rss": {
+    "excluded": true,
+    "category": "번역과 일상"
   }
 }
